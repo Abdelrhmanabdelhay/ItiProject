@@ -1,0 +1,569 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+}
+.first-nav{
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 80px; 
+padding-bottom: 4PX;
+}
+hr{
+    border: none;              
+    height: 1px;                
+    background: #9393938C;  
+    width: 90%;                 
+    margin: 0 auto;            
+}
+.second-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 70px; 
+}
+.second-nav img{
+    padding-bottom: 20px;
+}
+.second-nav .links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.links a{
+    position: relative; 
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    font-size: 20px;
+    color: #000000;
+}
+.links a:hover {
+    color: #FF9934; 
+}
+.links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 5px;
+    background: url('assets/Vector\ 4.png') no-repeat center;
+    background-size: contain;
+    transition: width 0.3s ease;
+}
+.links a:hover::after {
+    width: 100%;
+}
+.sign-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 111.26px;
+    height: 40px;
+    border-radius: 50px;
+    background-color: #133A5E;
+    text-align: center;
+    text-decoration: none;
+}
+.sign-button span{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: Bold; 
+    font-size: 18px;
+    color: white;
+}
+.links a.sign-button::after {
+    content: none !important;
+}
+.main-container{
+    background-color: #EEEEEE59;
+    height: 777px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.text-part{
+    width: 25%;
+}
+.text-part h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 35px;
+    color: #000000;
+    padding-bottom: 35px;
+}
+.text-part p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 28px;
+    color: #424242;
+    padding-bottom: 35px;
+}
+.text-part a{
+    text-decoration: none;
+    cursor: pointer;
+    width: 232px;
+    height: 60px;
+    background-color: #133A5E;
+    border-radius: 32px;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image-part{
+    width: 25%;
+    background-image: url(assets/Group\ 10137.png);
+    width: 709px;
+    height: 667px;
+}
+.shop-bycategory{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.head-shop{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+.head-shop h1{
+     font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 35px;
+    color: #133A5E;
+}
+.arrows{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+.items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 30px;
+}
+.item {
+    width: 200px;
+    text-align: center;
+    position: relative;
+    margin-left: 50px;
+}
+
+.blob {
+    width: 180px;
+    height: 130px;
+    background: #EEEEEE80; 
+    border-radius: 50% 60% 50% 70% / 60% 50% 70% 50%; 
+    position: absolute;
+    top: 0;
+    left: 10px;
+    z-index: 1;
+        flex-shrink: 0;   
+
+}
+
+.sofa-img {
+    width: 150px;
+    position: relative;
+    z-index: 2; 
+}
+
+.title {
+    margin-top: 40px;
+    font-size: 18px;
+    font-weight: 400px;
+    font-family: "Poppins", sans-serif;
+    color: #133A5E;
+}
+.best-selling{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 50px;
+    margin-top: 80px;
+}
+.best-selling a{
+    text-decoration: none;
+    width: 121px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #133A5E;
+    border-radius: 32px;
+    color: #133A5E;
+    font-size: 16px;
+    font-weight: 400px;
+    font-family: "Poppins", sans-serif;
+}
+.selling-card{
+    width: 300px;
+    height: 450px;
+    background-image: url(assets/chair.jpg);
+background-position: center -20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: relative;
+    left: 100px;
+    top: 30px;
+    z-index: 1;
+    flex-shrink: 0;   
+
+}
+.selling-card .white-container{
+    width: 300px;
+    height: 124px;
+    background-color: white;
+    position: absolute;
+    z-index: 2;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;    
+    bottom: 0;
+}
+.green-container{
+width:80px ;
+height: 30px;
+background-color: #8FC83D;
+border-radius: 24px;
+display: flex;
+
+justify-content: center;
+align-items: center;
+gap: 5px;
+}
+.number{
+    color: white;
+        font-size: 18px;
+    font-weight: 400px;
+    font-family: "Poppins", sans-serif;
+}
+.rating-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
+}
+.rate-part{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.white-container h1{
+    color: #000000;
+    font-size: 18px;
+    font-weight: 400px;
+    font-family: "Poppins", sans-serif;
+    padding: 20px;
+}
+.price{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+.price p{
+    text-decoration: line-through;
+    color: rgba(0, 0, 0, 0.75);
+    opacity: 0.75;
+        margin-left: 20px; /* keep old price in place */
+
+}
+#icon{
+    width: 40px;
+    height: 40px;
+    background-color: #FF9934;
+    font-size: large;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+.best-cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-right: 250px;
+
+}
+.offer-cards{
+    margin-top: 150px;
+}
+.offer-container{
+    width: 510px;
+    height: 356px;
+    background-color:#EEEEEE;
+    border-radius: 16px;
+    position: relative;
+    left: 50px;
+    top: 30px;
+    display: flex;  
+    overflow: hidden;   
+}
+
+.left-offer-cont{
+    width: 55%;
+    padding: 25px 0px;
+    padding-left: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 45px;
+}
+
+.left-offer-cont .saving-btn{
+    width: 120px;
+    height: 34px;
+    background-color: white;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+}
+
+.left-offer-cont h1{
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: #000000;
+}
+
+.left-offer-cont p{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: #000000;
+}
+
+.left-offer-cont .Buy-btn{
+    width: 120px;
+    height: 40px;
+    border-radius: 32px;
+    background-color: #133A5E;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.right-offer-cont{
+    width: 45%;
+    background-image: url(assets/white-chair.png);
+    background-repeat: no-repeat;
+    background-position: center 50%;
+}
+.cards-offer{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 100px;
+}
+.manycards{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-right: 250px;
+    margin-top: 300px;
+}
+.Services{
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: #133A5E;
+    margin-bottom: 50px;
+}
+.services-wrapper {
+    position: relative;
+    width: 100%;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.blue-bg {
+    width: 90%;
+    height: 685px;
+    background-color: #133A5E;
+    border-radius: 40px;
+}
+
+.cards-row {
+    position: absolute;
+    top: -60px;   
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.serv-card {
+    width: 260px;
+    height: 327px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #00000015;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    gap: 35px;
+}
+.serv-card h1 {
+    font-size: 20px;
+    margin: 0;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: #133A5E;
+    text-align: center;
+}
+
+.serv-card p {
+    text-align: center;
+    color: #646161;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.4;
+    margin: 0;
+    opacity: 0.80;
+}
+.sofa-imgs {
+    position: absolute;
+    bottom: -90px;   
+    width: 60%;
+}
+.part{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.footer {
+    background-color: #F3F3F3;
+    width: 93.5%;
+    padding: 50px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-top: 200px;
+    
+}
+
+.furn-part {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 250px;
+    width: 30%;
+}
+
+.furn-part p {
+    color: #444;
+    margin-left: 20px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    margin-top: 20px;
+}
+
+.loc {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 20px;
+
+}
+.comp-part{
+        width: 20%;
+        margin-top: 30px;
+}
+
+.comp-part h3 {
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.linkos, .categories {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.linkos a,
+.categories a {
+    text-decoration: none;
+    color: #5F6D7E;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.linkos a:hover,
+.categories a:hover {
+    color: #000;
+}
+
+.categories {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.categories .row {
+    display: flex;
+    justify-content: flex-start;
+    width: 160px;   
+    gap: 40px;
+}
+
+.categories a {
+    text-decoration: none;
+    color: #5F6D7E;
+    font-size: 16px;
+}
+.copy-right{
+    width:98%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 14px;
+    padding-left: 50px;
+    padding-right: 120px;
+}
